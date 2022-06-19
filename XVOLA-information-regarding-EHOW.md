@@ -41,7 +41,7 @@ We'll follow up with some suggestions to help make your company stand out and cr
 Verify that your contact details appear on the site. It might appear to be a straightforward task to accomplish. But, we scanned many About Us pages while researching this article. You'll be surprised by the sheer number we found that did not contain contact information or a contact form.
 If someone has come up to checking your About Us page, there's an opportunity that they're thinking about joining your company or utilizing your services. Don't miss the opportunity to convert your potential customers into clients by making them visit a different contact page. Also, check out: 
 
-because on [ehow.com](ehow.com)
+because on [ehow.com](https://www.ehow.com)
 and with context to [xvola.com](xvola.com)
 
 Custom dimensions 1000x100 px.jpeg3. Put yourself in the shoes of a reader. and put yourself in the position of the reader. You can see what they're seeking? What are they aware of? The majority of About Us pages don't seem to have considered the issues. All of them.
