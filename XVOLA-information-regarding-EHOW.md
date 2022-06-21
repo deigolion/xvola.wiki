@@ -1,4 +1,4 @@
-XVOLA is a Informational Platform. We offer only the most relevant content which you will love. We're determined to provide you with only the best goods Informational as well as focusing on empowering information that attracts readers in and is focused on. We're working hard to transform our passion for Informational into a thriving website. We hope that you enjoy our Informational because we are thrilled to provide these to you.
+XVOLA is a Informational Platform. We offer only the most relevant content which you will love. We're determined to provide you with only the best goods Informational as well as focusing on empowering information that attracts readers in and is focused on. We're working hard to transform our passion for Informational into a thriving website. We hope that you enjoy our Informational because we are thrilled to provide.
 
 It is my intention to continue to make important news on my site for all to see. I would greatly appreciate your support and love.
 
